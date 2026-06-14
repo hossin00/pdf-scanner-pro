@@ -1,0 +1,27 @@
+{
+  "name": "PDF Scanner Pro",
+  "short_name": "PDF",
+  "description": "Scan documents, OCR text, sign PDFs. No cloud.",
+  "start_url": "/pdf-scanner-pro/",
+  "scope": "/pdf-scanner-pro/",
+  "display": "standalone",
+  "background_color": "#080810",
+  "theme_color": "#3b82f6",
+  "categories": [
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/pdf-scanner-pro/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pdf-scanner-pro/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
